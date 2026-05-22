@@ -1,0 +1,6 @@
+# TLS Tunnel Client Dependencies
+#
+# Core dependencies: None - uses Python standard library only
+#
+# Optional: For .env file support (allows configuration via .env files)
+python-dotenv>=1.0.0
